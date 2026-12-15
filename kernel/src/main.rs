@@ -178,7 +178,7 @@ pub extern "C" fn _start() -> ! {
                 let text_width = title.len() * 6 * scale;
                 let x = width.saturating_sub(text_width) / 2;
                 let y = height.saturating_sub(56) / 2;
-                draw_text(fb, x, y, title, scale, 0xFFFFFF);
+                draw_text(&fb, x, y, title, scale, 0xFFFFFF);
                 draw_text(
                     fb,
                     x.saturating_sub(12),
