@@ -169,9 +169,9 @@ pub extern "C" fn _start() -> ! {
                 let width = fb.width() as usize;
                 let height = fb.height() as usize;
 
-                fill_rect(fb, 0, 0, width, height, 0x101827);
+                fill_rect(&fb, 0, 0, width, height, 0x101827);
                 // Simple blue accent band and centered boot branding.
-                fill_rect(fb, 0, height.saturating_sub(8), width, 8, 0x29A6F6);
+                fill_rect(&fb, 0, height.saturating_sub(8), width, 8, 0x29A6F6);
 
                 let title = b"RUSTOS";
                 let scale = 8usize;
