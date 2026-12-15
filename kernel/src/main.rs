@@ -188,7 +188,7 @@ pub extern "C" fn _start() -> ! {
                     0x62C7FF,
                 );
                 let _ = writeln!(serial, "Framebuffer: {}x{} @ {} bpp", fb.width(), fb.height(), fb.bpp());
-            } else {
+            } else {a6f6
                 let _ = writeln!(serial, "Framebuffer is not 32 bpp; splash skipped.");
             }
         } else {
